@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📄 Resume Screening AI Agent
 
 An AI agent that ingests a Job Description and a batch of resumes (PDF /
@@ -349,3 +350,4 @@ object the LLM stage's JSON output ultimately feeds into:
 - **LLM call fails (network/rate limit)** — the app automatically falls
   back to heuristic scoring for that resume and shows the underlying error
   in the candidate's detail card so you can diagnose it.
+

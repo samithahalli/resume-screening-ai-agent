@@ -1,0 +1,53 @@
+Job Title: Senior Backend Software Engineer (Python)
+
+Company: NovaTech Solutions
+Location: Bengaluru, India (Hybrid)
+Experience Required: 4-8 years
+
+About the Role:
+We are looking for a Senior Backend Software Engineer to design, build, and scale
+our core platform services. You will work closely with product managers, data
+scientists, and frontend engineers to deliver reliable, high-performance APIs and
+services that power our fintech products.
+
+Responsibilities:
+- Design and implement scalable backend services using Python (FastAPI/Django/Flask)
+- Build and maintain RESTful APIs and microservices
+- Write clean, well-tested, maintainable code following best practices
+- Work with relational (PostgreSQL/MySQL) and NoSQL (MongoDB/Redis) databases
+- Design and optimize database schemas and queries for performance
+- Implement CI/CD pipelines and contribute to DevOps practices (Docker, Kubernetes, AWS)
+- Collaborate with cross-functional teams in an Agile/Scrum environment
+- Mentor junior engineers and participate in code reviews
+- Ensure application security, scalability, and reliability
+- Integrate third-party APIs and payment gateways
+- Write unit, integration, and end-to-end tests
+
+Required Skills:
+- Strong proficiency in Python and object-oriented programming
+- Experience with at least one modern web framework (FastAPI, Django, or Flask)
+- Solid understanding of REST API design principles
+- Experience with SQL databases (PostgreSQL preferred) and ORM tools (SQLAlchemy/Django ORM)
+- Familiarity with NoSQL databases such as MongoDB or Redis
+- Hands-on experience with Docker and containerization
+- Experience with cloud platforms, preferably AWS (EC2, S3, Lambda, RDS)
+- Understanding of CI/CD tools such as Jenkins, GitHub Actions, or GitLab CI
+- Knowledge of microservices architecture and message queues (Kafka/RabbitMQ)
+- Strong understanding of data structures, algorithms, and system design
+- Experience with version control (Git) and Agile development methodologies
+- Excellent problem-solving and communication skills
+
+Preferred Qualifications:
+- Experience in the fintech or payments domain
+- Knowledge of machine learning basics and data pipelines
+- Experience with GraphQL
+- Familiarity with Kubernetes and Terraform
+- Contributions to open-source projects
+
+Education:
+- Bachelor's or Master's degree in Computer Science, Engineering, or a related field
+
+Soft Skills:
+- Strong communication and collaboration skills
+- Ability to work independently and take ownership of projects
+- Analytical thinking and attention to detail

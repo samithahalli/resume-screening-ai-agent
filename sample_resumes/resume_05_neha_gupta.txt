@@ -1,0 +1,26 @@
+Neha Gupta
+Data Analyst
+neha.gupta@example.com | +91-98123-45678 | Delhi, India
+
+SUMMARY
+Data analyst with 3 years of experience in data visualization, reporting,
+and SQL based analysis. Basic exposure to Python for data processing.
+
+SKILLS
+SQL, Excel, Power BI, Tableau, Python (pandas, numpy - basic), MySQL,
+Statistics, Data Visualization, PowerPoint
+
+EXPERIENCE
+Data Analyst, RetailMetrics Inc (2021 - Present) | 3 years
+- Built dashboards in Power BI and Tableau for sales performance tracking
+- Wrote SQL queries to extract and analyze data from MySQL databases
+- Automated recurring reports using Python pandas scripts
+
+Business Analyst Intern, MarketPulse (2020 - 2021) | 1 year
+- Assisted senior analysts with Excel based reporting
+
+EDUCATION
+B.Com, Delhi University, 2020
+
+CERTIFICATIONS
+Microsoft Power BI Data Analyst Associate

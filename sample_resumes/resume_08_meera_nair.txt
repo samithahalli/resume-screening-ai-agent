@@ -1,0 +1,23 @@
+Meera Nair
+QA / Test Engineer
+meera.nair@example.com | +91-99001-12233 | Kochi, India
+
+SUMMARY
+QA engineer with 2 years of experience in manual and automated testing of
+web applications. Basic scripting knowledge in Python for test automation.
+
+SKILLS
+Manual Testing, Selenium, Python (basic scripting), Postman, JIRA, SQL
+(basic), Test Case Design, Bug Tracking, Agile
+
+EXPERIENCE
+QA Engineer, AppSure Testing Services (2022 - Present) | 2 years
+- Executed manual and automated test cases using Selenium with Python
+- Wrote API test scripts using Postman and basic Python requests library
+- Logged and tracked defects in JIRA
+
+QA Intern, SoftCheck Labs (2021 - 2022) | 1 year
+- Assisted in manual regression testing
+
+EDUCATION
+B.Sc. in Computer Science, Kerala University, 2021

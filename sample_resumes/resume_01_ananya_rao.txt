@@ -1,0 +1,38 @@
+Ananya Rao
+Senior Backend Software Engineer
+Email: ananya.rao@example.com | Phone: +91-98765-43210 | Bengaluru, India
+
+SUMMARY
+Results-driven backend engineer with 6 years of experience building scalable
+Python microservices for fintech and payments platforms. Deep expertise in
+FastAPI, PostgreSQL, Docker, Kubernetes, and AWS.
+
+SKILLS
+Python, FastAPI, Django, Flask, REST API design, PostgreSQL, MySQL, MongoDB,
+Redis, SQLAlchemy, Docker, Kubernetes, AWS (EC2, S3, Lambda, RDS), Kafka,
+RabbitMQ, CI/CD, Jenkins, GitHub Actions, Git, microservices, system design,
+Agile/Scrum, unit testing, pytest
+
+EXPERIENCE
+Senior Backend Engineer, PayNow Technologies (2021 - Present) | 3 years
+- Designed and implemented microservices handling 2M+ daily transactions using
+  FastAPI and PostgreSQL
+- Led migration of monolith to microservices architecture on Kubernetes/AWS
+- Integrated third-party payment gateways (Razorpay, Stripe) and built
+  reconciliation pipelines
+- Mentored 4 junior engineers and led code review process
+- Built CI/CD pipelines with GitHub Actions reducing deployment time by 60%
+
+Backend Engineer, FinEdge Systems (2019 - 2021) | 2 years
+- Built REST APIs using Django and Django REST Framework
+- Optimized PostgreSQL queries, reducing API latency by 40%
+- Implemented Redis caching layer and Kafka based event streaming
+
+Software Engineer, TechStart Pvt Ltd (2018 - 2019) | 1 year
+- Developed internal tools using Flask and MongoDB
+
+EDUCATION
+B.Tech in Computer Science, Indian Institute of Technology (IIT), 2018
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate

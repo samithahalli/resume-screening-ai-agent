@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📄 Resume Screening AI Agent
 
 An AI agent that ingests a Job Description and a batch of resumes (PDF /
